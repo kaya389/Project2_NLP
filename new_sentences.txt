@@ -1,0 +1,3 @@
+It's raining cats and dogs, so the match was postponed. | Bardaktan boşanırcasına yağmur yağdığı için maç ertelendi.
+The patch fixes a race condition in the scheduler. | Yama, zamanlayıcıdaki bir yarış durumunu düzeltiyor.
+Break a leg tonight! | Bu akşam bol şans!
